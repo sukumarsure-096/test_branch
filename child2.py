@@ -1,0 +1,1 @@
+print('file from child2')
